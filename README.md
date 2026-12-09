@@ -51,7 +51,7 @@ Here are some of my learning projects and development work:
 
 | Project | Description |
 |---|---|
-| 🎂 Birthday Invitation | A creative birthday invitation website |
+| ⌨️ Wedding Invitation | A creative birthday invitation website |
 | 🚘 CarLuxe | A modern car website design |
 | 📚 Student Management | React JS CRUD coursework project |
 | 🌐 Web Development | HTML, CSS, JavaScript practice projects |
